@@ -1,0 +1,10 @@
+{
+  "name": "autofix-demo",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable demo app for a Copilot Autofix presentation. Do not deploy.",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  }
+}
